@@ -1,0 +1,293 @@
+{
+"site": {
+"name": "Dhruv Garg Portfolio",
+"locale": "en-IN",
+"theme": "minimal-premium",
+"seo": {
+"title": "Dhruv Garg | Backend Engineer",
+"description": "Backend Engineer building scalable Java systems, developer platforms, AI-powered applications, and SaaS products.",
+"canonicalUrl": "https://dhruvgarg.dev"
+}
+},
+"person": {
+"name": "Dhruv Garg",
+"headline": "Backend Engineer building scalable Java systems, developer platforms, and SaaS products.",
+"summary": "Backend Engineer with 2.5+ years of experience building high-performance Java microservices, backend frameworks, and production-grade SaaS platforms. Specialized in distributed systems, performance optimization, developer tooling, cloud deployments, and end-to-end product ownership.",
+"resumeUrl": "",
+	"image": "",
+"location": {
+"city": "Noida",
+"region": "Uttar Pradesh",
+"country": "India"
+},
+"contact": {
+"email": "[dhruvgarg79@gmail.com](mailto:dhruvgarg79@gmail.com)"
+},
+"links": [
+{
+"label": "LinkedIn",
+"url": "https://linkedin.com/in/dhruvgarg79"
+},
+{
+"label": "GitHub",
+"url": "https://github.com/akuma-dhruv"
+}
+]
+},
+"hero": {
+"eyebrow": "Backend Engineer",
+"title": "Building scalable backend systems, developer platforms, and products people actually use.",
+"subtitle": "I design and ship Java microservices, SaaS platforms, framework abstractions, and AI-powered applications with a focus on performance, scalability, and maintainability.",
+"highlights": [
+"2.5+ years building backend systems",
+"40% query performance improvement",
+"37% memory optimization",
+"90+ technical interviews conducted"
+],
+"ctas": [
+{
+"label": "View Projects",
+"target": "#projects"
+},
+{
+"label": "Contact Me",
+"target": "#contact"
+}
+]
+},
+"metrics": [
+{
+"label": "API response time reduction",
+"value": "30%"
+},
+{
+"label": "Query efficiency improvement",
+"value": "40%"
+},
+{
+"label": "Heap usage reduction",
+"value": "37%"
+},
+{
+"label": "Technical interviews conducted",
+"value": "90+"
+},
+{
+"label": "Interns and engineers mentored",
+"value": "30+"
+},
+{
+"label": "Platform enhancements delivered",
+"value": "10+"
+}
+],
+"projects": [
+{
+"title": "SeedhaHissab",
+"description": "Production-ready SaaS platform for financial management and business ledger workflows. Architected and developed a complete system supporting project-based accounting, transaction tracking, installment management, vendor and customer relationships, personal ledgers, role-based access control, and collaborative partner workflows.",
+"technologies": [
+"Java 17",
+"Spring Boot 3",
+"Spring Security",
+"JWT Authentication",
+"PostgreSQL",
+"Flyway",
+"React 19",
+"Vite",
+"Tailwind CSS",
+"TanStack Query",
+"Docker",
+"Nginx",
+"Cloudflare",
+"DigitalOcean",
+"Swagger/OpenAPI"
+],
+"metrics": [
+"Multi-tenant SaaS architecture",
+"Production deployment with staging and production environments",
+"Role-based access control and permission-aware workflows",
+"Complete ownership from architecture to deployment"
+],
+"links": [
+{
+"label": "Live Platform",
+"url": "https://seedhahissab.tech"
+}
+]
+},
+{
+"title": "SpaceZen",
+"description": "AI-powered inventory intelligence platform that helps users organize, search, and interact with physical belongings through natural language. Supports infinitely nested storage hierarchies, semantic search, AI-assisted inventory operations, household collaboration, and extensible metadata modeling.",
+"technologies": [
+"React",
+"TypeScript",
+"Vite",
+"Express.js",
+"PostgreSQL",
+"Drizzle ORM",
+"Clerk Authentication",
+"Gemini AI",
+"PNPM Monorepo"
+],
+"metrics": [
+"AI-powered inventory assistant",
+"Infinite-depth storage hierarchy",
+"Semantic search architecture",
+"Cloud-agnostic deployment design"
+],
+"links": [
+{
+"label": "Live Platform",
+"url": "https://spacezen.app"
+}
+]
+}
+],
+"experience": [
+{
+"company": "Zopsmart Technology",
+"role": "Software Development Engineer - 1",
+"location": "Noida, India",
+"startDate": "2023-07",
+"endDate": "Present",
+"summary": "Building backend platforms, framework abstractions, distributed systems, and scalable microservices used across internal and customer-facing products.",
+"highlights": [
+"Delivered 10+ platform enhancements across student, trainer, and admin systems",
+"Reduced API response times by 30%",
+"Reduced platform latency by 20%",
+"Improved user engagement by 15%",
+"Integrated multiple database and search technologies across 10+ APIs",
+"Built framework-level capabilities comparable to Spring Boot features"
+],
+"technologies": [
+"Java",
+"Spring Boot",
+"Hibernate",
+"gRPC",
+"REST APIs",
+"MySQL",
+"MongoDB",
+"Redis",
+"Kafka",
+"Elasticsearch",
+"Solr"
+]
+},
+{
+"company": "Zopsmart Technology",
+"role": "Software Development Engineer Intern",
+"location": "Noida, India",
+"startDate": "2023-01",
+"endDate": "2023-07",
+"summary": "Developed backend systems using the in-house Golang framework while improving overall code quality and maintainability.",
+"highlights": [
+"Implemented dependency injection architecture",
+"Integrated structured logging and SQL database interactions",
+"Resolved 50+ linting issues",
+"Delivered a complete low-level design implementation"
+],
+"technologies": [
+"Go",
+"SQL",
+"Dependency Injection",
+"Logging"
+]
+}
+],
+"skills": {
+"Languages": [
+"Java",
+"Go",
+"C++"
+],
+"Backend": [
+"Spring Boot",
+"Spring Security",
+"Hibernate",
+"REST APIs",
+"gRPC",
+"Microservices"
+],
+"Databases": [
+"PostgreSQL",
+"MySQL",
+"MongoDB",
+"Cassandra",
+"Redis",
+"ClickHouse"
+],
+"Cloud & DevOps": [
+"AWS",
+"Azure",
+"GCP",
+"Docker",
+"Nginx",
+"Cloudflare",
+"DigitalOcean",
+"CI/CD"
+],
+"Search & Messaging": [
+"Kafka",
+"Elasticsearch",
+"Solr"
+],
+"Frontend": [
+"React",
+"TypeScript",
+"Vite",
+"Tailwind CSS"
+],
+"Tools": [
+"Git",
+"GitHub",
+"JUnit",
+"Mockito",
+"Swagger",
+"Postman",
+"JMeter",
+"Grafana",
+"VisualVM"
+]
+},
+"leadership": [
+{
+"type": "Mentorship",
+"title": "Mentored 30+ interns and engineers",
+"summary": "Guided engineers on software design, scalability, testing, code quality, and engineering best practices."
+},
+{
+"type": "Hiring",
+"title": "Conducted 90+ technical interviews",
+"summary": "Interviewed candidates for internship and full-time software engineering positions."
+},
+{
+"type": "Community",
+"title": "Google Developer Student Clubs Core Team",
+"summary": "Organized and conducted workshops, coding sessions, and developer-focused community events."
+}
+],
+"education": [
+{
+"school": "Maharishi Markandeshwar Engineering College",
+"degree": "B.Tech in Computer Science Engineering",
+"startDate": "2019",
+"endDate": "2023",
+"gpa": "8.5/10"
+}
+],
+"contact": {
+"email": "dhruvgarg79@gmail.com",
+"location": "Noida, Uttar Pradesh, India",
+"socials": [
+{
+"label": "LinkedIn",
+"url": "https://linkedin.com/in/dhruvgarg79"
+},
+{
+"label": "GitHub",
+"url": "https://github.com/akuma-dhruv"
+}
+]
+}
+}
+

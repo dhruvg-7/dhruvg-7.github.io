@@ -1,0 +1,63 @@
+### OS
+.DS_Store
+Thumbs.db
+
+### Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.venv/
+pip-log.txt
+.pytest_cache/
+
+### IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+### Logs
+*.log
+logs/
+*.log.*
+
+### Mac
+Icon\r
+
+### Misc
+*.swp
+*.tmp
+*~
+
+# Ignore local runtime files
+*.pid
+
+# Ignore system files from editors
+*.iml
+
+# Ignore build outputs
+dist/
+build/
+.bundle/
+coverage/
+
+# Secrets
+.env
+.env.*.local
+
+# OS generated files
+ehthumbs.db
+
+# Temporary files
+.cache/
