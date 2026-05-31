@@ -5,7 +5,7 @@
     scrollSpy: null,
   };
 
-  const prefersDark = () => window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const prefersLight = () => window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
 
   const setTheme = (theme) => {
     const nextTheme = theme === 'dark' ? 'dark' : 'light';
@@ -23,7 +23,7 @@
 
   const initTheme = () => {
     const storedTheme = localStorage.getItem('portfolio-theme');
-    setTheme(storedTheme || (prefersDark() ? 'dark' : 'light'));
+    setTheme(storedTheme || (prefersLight() ? 'dark' : 'light'));
   };
 
   const loadJson = async () => {
