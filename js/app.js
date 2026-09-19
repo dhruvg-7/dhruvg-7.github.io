@@ -26,10 +26,35 @@
     setTheme(storedTheme || (prefersLight() ? 'dark' : 'light'));
   };
 
+  const resolveJsonPath = () => {
+    // 1. Explicit global override (set by dedicated HTML entry points like product.html)
+    if (window.PORTFOLIO_DATA_PATH) {
+      return window.PORTFOLIO_DATA_PATH;
+    }
+
+    // 2. Query param support: ?profile=product → data/product_portfolio.json
+    const params = new URLSearchParams(window.location.search);
+    const profile = params.get('profile');
+    if (profile && /^[a-zA-Z0-9_-]+$/.test(profile)) {
+      return `data/${profile}_portfolio.json`;
+    }
+
+    // 3. Path-based route support: /product or /product.html → data/product_portfolio.json
+    const pathname = window.location.pathname;
+    const pathMatch = pathname.match(/\/([a-zA-Z0-9_-]+)(?:\.html)?$/);
+    if (pathMatch && pathMatch[1] && pathMatch[1] !== 'index') {
+      return `data/${pathMatch[1]}_portfolio.json`;
+    }
+
+    // Default fallback
+    return 'data/portfolio.json';
+  };
+
   const loadJson = async () => {
-    const response = await fetch('data/portfolio.json', { cache: 'no-store' });
+    const jsonPath = resolveJsonPath();
+    const response = await fetch(jsonPath, { cache: 'no-store' });
     if (!response.ok) {
-      throw new Error(`Failed to load portfolio.json (${response.status})`);
+      throw new Error(`Failed to load ${jsonPath} (${response.status})`);
     }
     return response.json();
   };
@@ -153,8 +178,8 @@
         }
       });
     }, {
-      threshold: 0.12,
-      rootMargin: '0px 0px -8% 0px',
+      threshold: 0.01,
+      rootMargin: '200px 0px 200px 0px',
     });
 
     nodes.forEach((node) => state.observer.observe(node));

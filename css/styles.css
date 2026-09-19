@@ -320,6 +320,22 @@ button {
   pointer-events: none;
 }
 
+.hero__card--no-portrait {
+  grid-template-columns: 1fr !important;
+}
+
+.hero__card--no-portrait .hero__title {
+  max-width: 28ch;
+}
+
+.hero__card--no-portrait .hero__subtitle {
+  max-width: 56rem;
+}
+
+.hero__card--no-portrait .hero__content {
+  padding-right: 0;
+}
+
 .hero__content {
   position: relative;
   z-index: 1;
@@ -754,7 +770,7 @@ body.nav-open {
 }
 
 @media (min-width: 860px) {
-  .hero__card {
+  .hero__card:not(.hero__card--no-portrait) {
     grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
     align-items: center;
   }

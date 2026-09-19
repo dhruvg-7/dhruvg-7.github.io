@@ -1,37 +1,54 @@
-# Static Portfolio
+# Content-Driven Portfolio Generator
 
-This portfolio is fully static and content-driven.
+A static, dynamic content-driven portfolio system supporting **multiple profile routes** from independent JSON files.
 
-## Structure
+## How Multi-Routing Works
 
-- `index.html` – semantic shell with no hardcoded personal content
-- `css/styles.css` – responsive layout and visual system
-- `js/app.js` – bootstrap, theme toggle, navigation, SEO, scroll reveal
-- `js/renderers.js` – dynamic section renderers
-- `data/portfolio.json` – single source of truth for all content
-- `assets/` – optional images, resume PDF, icons, and social previews
+The architecture automatically resolves which JSON content file to load based on three simple mechanisms:
 
-## Editing
+1. **HTML Entry Point (Recommended for clean URLs):**  
+   - `index.html` → Loads `data/portfolio.json` (Backend Engineering Persona)
+   - `product.html` → Loads `data/product_portfolio.json` (Technical Product Manager / APM Persona)
+   - *To add a 3rd portfolio:* Create `data/yourname_portfolio.json` and a `yourname.html` containing:
+     ```html
+     <script>window.PORTFOLIO_DATA_PATH = 'data/yourname_portfolio.json';</script>
+     ```
 
-Update only `data/portfolio.json` to change content.
+2. **URL Query Parameter:**  
+   - `index.html?profile=product` → Loads `data/product_portfolio.json`
+   - `index.html?profile=tpm` → Loads `data/tpm_portfolio.json`
 
-Sections render only when the matching JSON data exists.
-Empty arrays are hidden automatically.
+3. **URL Path Match:**  
+   - `/product` or `/product.html` → Loads `data/product_portfolio.json`
 
-## Notes
+## Available Profiles
 
-- Replace the placeholder social links with real URLs.
-- Put the downloadable resume URL in `data/portfolio.json` and point the CTA to it.
-- Add an Open Graph image in `assets/` if needed.
+| Profile | Route | JSON File | Persona |
+|---|---|---|---|
+| **Default** | `index.html` or `/` | `data/portfolio.json` | Backend Engineer |
+| **Product** | `product.html` or `?profile=product` | `data/product_portfolio.json` | Associate / Technical Product Manager |
 
-## Local run
+## Folder Structure
 
-Because this is a static site, open it through any static server or hosting platform.
+```
+portfolio/
+├── index.html                    # Default entry point (Backend Engineer)
+├── product.html                  # Product Manager entry point
+├── css/
+│   └── styles.css                # Visual design system & responsive layout
+├── js/
+│   ├── app.js                    # Multi-route JSON loader & state management
+│   └── renderers.js              # Section-by-section DOM renderers
+├── data/
+│   ├── portfolio.json            # Backend engineering profile data
+│   └── product_portfolio.json    # Product management profile data
+└── assets/
+    ├── Dhruv_Garg_Resume_APM.pdf # Downloadable APM resume
+    └── Dhruv_Garg_Resume_TPM.pdf # Downloadable TPM resume
+```
 
-Examples:
+## Adding a New Portfolio in 3 Steps
 
-- VS Code Live Server
-- Python `http.server`
-- GitHub Pages
-- Netlify
-- Cloudflare Pages
+1. Create `data/<name>_portfolio.json` with your custom profile content.
+2. Create `<name>.html` by copying `product.html` and updating `window.PORTFOLIO_DATA_PATH = 'data/<name>_portfolio.json';`.
+3. Open `<name>.html` or `index.html?profile=<name>` in your browser. Done!

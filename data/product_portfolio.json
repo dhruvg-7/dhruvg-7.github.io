@@ -1,0 +1,346 @@
+{
+  "site": {
+    "name": "Dhruv Garg | Technical Product Manager",
+    "locale": "en-IN",
+    "theme": "minimal-premium",
+    "seo": {
+      "title": "Dhruv Garg | Technical Product Manager & APM",
+      "description": "Technical Product Manager with 3+ years of experience leading 20+ person squads, architecting enterprise platforms, driving AIOps initiatives, and managing pre-sales.",
+      "canonicalUrl": "https://dhruvgarg.dev/product"
+    }
+  },
+  "person": {
+    "name": "Dhruv Garg",
+    "headline": "Technical Product Manager | AI & Enterprise B2B SaaS",
+    "summary": "Technical Product Manager with 3+ years of experience owning product lifecycles for enterprise B2B SaaS platforms. Leading 20+ person cross-functional squads, architecting configurable platform layers (40% faster onboarding), delivering AIOps intelligence suites, and spearheading international pre-sales engagements.",
+    "resumeUrl": "assets/Dhruv_Garg_Resume_APM.pdf",
+    "image": "",
+    "location": {
+      "city": "Noida",
+      "region": "Uttar Pradesh",
+      "country": "India"
+    },
+    "contact": {
+      "email": "dhruvgargfn@gmail.com",
+      "phone": "+91-9411296870"
+    },
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/dhruvgarg79"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/akuma-dhruv"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Technical Product Manager",
+    "title": "Orchestrating complex platform delivery, AIOps, and enterprise product roadmaps.",
+    "subtitle": "Bridging executive vision with engineering execution — leading 20+ person cross-functional squads, defining universal platform architectures, and shipping scalable SaaS products.",
+    "highlights": [
+      "Orchestrating 3 squads (20+ personnel)",
+      "40% faster client onboarding",
+      "30% reduction in manual ITSM tickets",
+      "International pre-sales for government RFIs/RFPs"
+    ],
+    "ctas": [
+      {
+        "label": "View Experience",
+        "target": "#experience"
+      },
+      {
+        "label": "View Projects",
+        "target": "#projects"
+      },
+      {
+        "label": "Download Resume",
+        "href": "assets/Dhruv_Garg_Resume_APM.pdf",
+        "download": true
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "label": "Cross-functional squad scale",
+      "value": "20+ members"
+    },
+    {
+      "label": "Client onboarding cycle reduction",
+      "value": "40%"
+    },
+    {
+      "label": "Sprint delivery acceleration",
+      "value": "30%"
+    },
+    {
+      "label": "ITSM manual ticket reduction",
+      "value": "30%"
+    },
+    {
+      "label": "Platform latency reduction",
+      "value": "20%"
+    },
+    {
+      "label": "Enterprise platforms led",
+      "value": "3"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Universal Field Service Platform (FSM)",
+      "description": "Designed and delivered an industry-agnostic Field Service Management platform supporting multi-tenant deployment across telecom, utilities, and consumer services. Re-architected ITSM assumptions into universal entities (Work, Asset, Location) with dynamic form engines and adapter-based external integrations.",
+      "technologies": [
+        "Product Discovery",
+        "PRDs / BRDs",
+        "Adapter Architecture",
+        "Offline-First Design",
+        "White-Labeling",
+        "Multi-Org Auth",
+        "AIOps Chatbot",
+        "Dynamic Forms"
+      ],
+      "metrics": [
+        "40% faster client onboarding via adapter layer",
+        "30% reduction in manual ITSM ticket handling",
+        "Offline-first sync for low-connectivity field technicians",
+        "White-labeled mobile apps deployed across 3 enterprise clients"
+      ],
+      "links": []
+    },
+    {
+      "title": "SeedhaHissab",
+      "description": "Self-funded B2B SaaS platform for financial management and business ledger workflows. Acted as sole product manager and system architect — conducting SME market discovery, defining role-based access control, and engineering multi-entity transaction models.",
+      "technologies": [
+        "Product Management",
+        "SME Market Discovery",
+        "Java 17",
+        "Spring Boot 3",
+        "PostgreSQL",
+        "React 19",
+        "Docker",
+        "Vercel",
+        "Cloudflare"
+      ],
+      "metrics": [
+        "0-to-1 full product lifecycle ownership",
+        "99.9% production uptime SLA",
+        "Multi-entity financial tracking model without direct transactions",
+        "Intuitive role-based permission system"
+      ],
+      "links": [
+        {
+          "label": "Live Platform",
+          "url": "https://seedhahissab.tech"
+        }
+      ]
+    },
+    {
+      "title": "SpaceZen",
+      "description": "AI-powered workplace inventory platform supporting natural-language interaction, infinite storage hierarchy, and semantic search. Designed end-to-end user journeys, metadata schemas, and AI assistant workflows.",
+      "technologies": [
+        "AI Product Management",
+        "Gemini AI Workflows",
+        "Semantic Search",
+        "TypeScript",
+        "Express.js",
+        "PostgreSQL",
+        "Clerk Auth"
+      ],
+      "metrics": [
+        "AI-assisted inventory operations",
+        "Semantic search architecture",
+        "Infinite-depth storage hierarchy"
+      ],
+      "links": [
+        {
+          "label": "Live Platform",
+          "url": "https://spacezen.app"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "IN2IT Technologies",
+      "role": "Technical Product Manager",
+      "location": "Noida, India",
+      "startDate": "2026-07",
+      "endDate": "Present",
+      "summary": "Leading product strategy, sprint execution, and technical delivery across 3 enterprise platforms with 20+ cross-functional personnel.",
+      "highlights": [
+        "Orchestrate 3 cross-functional delivery squads (20+ personnel) encompassing web (8), mobile (3), AI/ML (4), QA (4), and UX design (2). Drive dual-track agile execution by defining future-sprint UX wireframes while actively unblocking live engineering sprints across 3 enterprise platforms.",
+        "Drove simultaneous sprint execution across 3 product teams, owning the full delivery cycle — requirement gathering, task prioritization, UAT coordination, stakeholder sign-offs, and executive demos — operating as the single point of product accountability.",
+        "Designed and delivered a full AIOps intelligence layer for the ITSM platform — encompassing user chatbot, automated ticket lifecycle, and self-healing workflows — transforming the system into an intelligent, self-improving operations platform and reducing manual intervention by 30%.",
+        "Led the end-to-end overhaul and delivery of the Field Service Technician (FST) mobile app, enabling technicians to track, manage, and execute service requests on-the-go.",
+        "Architected a white-label framework for the end-user mobile app, enabling per-client branding, configuration, and deployment from a single codebase — accelerating multi-tenant client delivery.",
+        "Managed delivery and live-client support for iServe (end-user mobile app) across 3 enterprise clients, enabling mobile-first ticket creation and lifecycle management.",
+        "Spearhead technical pre-sales engagements for international government tenders (RFIs/RFPs), conducting live executive product demos and mapping complex compliance requirements to platform capabilities to drive enterprise B2B sales cycles.",
+        "Authored technical PRDs, API contracts, and system workflows, bridging leadership vision with engineering sprint execution.",
+        "Designed offline-first architecture for field technicians operating in low-connectivity environments, enabling seamless data capture and sync-on-reconnect workflows.",
+        "Defined a configurable workflow engine supporting dynamic forms, checklists, and business rules — enabling industry-specific customization without code changes.",
+        "Designed multi-organization authentication enabling single sign-on across multiple client tenants, simplifying user access for managed-service deployments."
+      ],
+      "technologies": [
+        "Product Management",
+        "Dual-Track Agile",
+        "AIOps & Chatbots",
+        "PRDs / BRDs",
+        "API Contracts",
+        "Technical Pre-Sales (RFI/RFP)",
+        "White-Labeling",
+        "Jira",
+        "Postman"
+      ]
+    },
+    {
+      "company": "ZopSmart Technologies",
+      "role": "Software Development Engineer-1 (Technical Lead)",
+      "location": "Noida, India",
+      "startDate": "2023-07",
+      "endDate": "2025-10",
+      "summary": "Led 6 developers through 10+ major platform enhancements, built core framework abstractions, and optimized high-throughput distributed microservices.",
+      "highlights": [
+        "Led a 6-developer cross-functional team through end-to-end execution of 10+ major platform enhancements, ensuring alignment with product goals",
+        "Spearheaded the core platform framework (Rocket Framework) used across 10+ internal services, cutting sprint delivery times by 30%",
+        "Collaborated with business stakeholders to resolve performance bottlenecks, achieving 30% faster API response times and 20% latency reduction",
+        "Drove feature development that increased user engagement by 15%",
+        "Integrated MySQL, MongoDB, Elasticsearch, ClickHouse, and Solr across 10+ high-throughput data APIs"
+      ],
+      "technologies": [
+        "Java 17",
+        "Spring Boot 3",
+        "gRPC",
+        "REST APIs",
+        "MySQL",
+        "MongoDB",
+        "Elasticsearch",
+        "ClickHouse",
+        "Docker",
+        "Team Leadership"
+      ]
+    },
+    {
+      "company": "SeedhaHissab & SpaceZen",
+      "role": "Founder & Technical Product Lead",
+      "location": "Noida, India",
+      "startDate": "2025-11",
+      "endDate": "Present",
+      "summary": "Built 2 independent 0-to-1 B2B SaaS platforms as sole product manager and system architect.",
+      "highlights": [
+        "Conducted deep market discovery on SME bookkeeping workflows to design intuitive user journeys and smart financial reminders",
+        "Engineered scalable Java/Spring Boot backend microservices with 99.9% uptime SLA",
+        "Redesigned vendor-to-project relational models to support multi-entity financial tracking"
+      ],
+      "technologies": [
+        "0-to-1 Product Management",
+        "SME Discovery",
+        "Java 17",
+        "Spring Boot",
+        "PostgreSQL",
+        "React",
+        "Docker",
+        "Cloudflare"
+      ]
+    }
+  ],
+  "skills": {
+    "Product Management": [
+      "Roadmap Planning",
+      "Product Discovery",
+      "PRDs / BRDs",
+      "Dual-Track Agile",
+      "User Journey Mapping",
+      "Feature Prioritization",
+      "Competitor Analysis",
+      "Wireframing",
+      "Sprint Management"
+    ],
+    "AI & Architecture": [
+      "AIOps Integration Strategy",
+      "LLM & Chatbot Workflows",
+      "API Contracts",
+      "Database Modeling",
+      "Microservices",
+      "Adapter Patterns",
+      "White-Label Architecture"
+    ],
+    "Technical Stack": [
+      "Java 17",
+      "Spring Boot 3",
+      "REST APIs",
+      "gRPC",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Elasticsearch",
+      "Docker",
+      "AWS",
+      "Cloudflare",
+      "Jira",
+      "Postman"
+    ],
+    "Pre-Sales & Stakeholders": [
+      "Government RFIs / RFPs",
+      "Executive Demos",
+      "Compliance Mapping",
+      "UAT & Sign-offs",
+      "Cross-functional Leadership"
+    ]
+  },
+  "leadership": [
+    {
+      "type": "Product Scale",
+      "title": "Leading 3 squads (20+ personnel)",
+      "summary": "Orchestrating web, mobile, AI/ML, QA, and UX design squads with dual-track sprint alignment."
+    },
+    {
+      "type": "Pre-Sales",
+      "title": "International Government Tenders",
+      "summary": "Driving technical pre-sales, live executive demos, and compliance mapping for international RFIs/RFPs."
+    },
+    {
+      "type": "Engineering Leadership",
+      "title": "Led 6 developers & 30+ interns",
+      "summary": "Guided cross-functional engineering teams on design patterns, velocity, code quality, and career growth."
+    }
+  ],
+  "education": [
+    {
+      "school": "Manipal University Jaipur",
+      "degree": "M.B.A in Product Management",
+      "startDate": "2026-01",
+      "endDate": "Present",
+      "gpa": "Enrolled"
+    },
+    {
+      "school": "Maharishi Markandeshwar Engineering College",
+      "degree": "B.Tech in Computer Science Engineering",
+      "startDate": "2019",
+      "endDate": "2023",
+      "gpa": "8.5/10"
+    }
+  ],
+  "contact": {
+    "email": "dhruvgargfn@gmail.com",
+    "location": "Noida, Uttar Pradesh, India",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/dhruvgarg79"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/akuma-dhruv"
+      }
+    ],
+    "ctas": [
+      {
+        "label": "Download APM Resume",
+        "href": "assets/Dhruv_Garg_Resume_APM.pdf",
+        "download": true
+      }
+    ]
+  }
+}

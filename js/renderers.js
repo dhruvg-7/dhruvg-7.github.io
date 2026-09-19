@@ -50,10 +50,11 @@
     const chips = highlights.length ? highlights.map((item) => `<div class="chip"><span class="chip__label">Highlight</span><span class="chip__value">${escapeHtml(item)}</span></div>`).join('') : '';
 
     const portraitUrl = data.portraitUrl || data.personImage || '';
+    const hasPortrait = Boolean(portraitUrl);
 
     return `<section class="section hero" id="hero" data-section="hero">
       <div class="section__inner">
-        <div class="hero__card reveal">
+        <div class="hero__card reveal ${hasPortrait ? '' : 'hero__card--no-portrait'}">
           <div class="hero__content">
             ${data.eyebrow ? `<span class="hero__eyebrow">${escapeHtml(data.eyebrow)}</span>` : ''}
             ${data.title ? `<h1 class="hero__title">${escapeHtml(data.title)}</h1>` : ''}
